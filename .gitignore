@@ -1,0 +1,20 @@
+echo "# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+out/
+
+# Logs
+*.log
+
+# System Files
+.DS_Store
+Thumbs.db" > clipoteca-backend/.gitignore
